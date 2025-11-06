@@ -2,21 +2,24 @@
 <html lang="en">
 	<head>
 		<meta charset="UTF-8">
-		<meta name="viewport" content="width=device-width" initial-scale="1.0">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Manipulating arrays</title>
+        <link rel="stylesheet" type="text/css" href="styles.css">
     </head>
     <body>
+        <!--Manipulating arrays practical challenge-->
         <header>
-            <!--Manipulating arrays practical challenge-->
             <h1>Manipulating arrays</h1>
-            <input type="text" id="ElementInput" placeholder="Enter a new element here">
-            <button onClick="addElement()">Add Element</button>
-            <button onClick="removeElement('first')">Remove first element</button>
-            <button onClick="removeElement('last')">Remove last element</button>
+        </header>
+        <main>
+            <input id="elementInput" type="text" placeholder="Enter a new element here">
+            <button onclick="addElement()">Add Element</button>
+            <button onclick="removeElement('first')">Remove first element</button>
+            <button onclick="removeElement('last')">Remove last element</button>
             <h2>Array Elements:</h2>
             <div id="arrayElements"></div>
-            <script src="script.js"></script>
-            <!--Manipulating arrays practical challenge-->
-        </header>
+        </main>
+        <script src="script.js"></script>
+        <!--Manipulating arrays practical challenge-->
     </body>
 </html>

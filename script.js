@@ -6,13 +6,13 @@ let array = [];
 
 // Function to display array elements
 function displayArray() {
-    const arrayContainer = document.getElementById("arrayElements").value;
+    const arrayContainer = document.getElementById("arrayElements");
     arrayContainer.innerHTML = ""; // Clear previous content
 
-    array.forEach((element, index) {
+    array.forEach((element, index) => {
         const elementDiv = document.createElement("div"); 
         // Create an element with a div tag
-        elementDiv.textContent = "Element ${index + 1}: ${element}";
+        elementDiv.textContent = `Element ${index + 1}: ${element}`;
         arrayContainer.appendChild(elementDiv);
     });
 }
@@ -21,7 +21,7 @@ function displayArray() {
 function addElement() {
     const elementInput = document.getElementById("elementInput").value.trim();
     // Remove any empty space or return from before and after the element input
-    if elementInput !== "" { // If there is something in the element input field
+    if (elementInput !== "") { // If there is something in the element input field
         array.push(elementInput); // Add the new input to the end of the array
         displayArray(); // Display the updated array
     } else {
